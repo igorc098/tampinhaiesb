@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tampinha Solidária IESB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://i.imgur.com/BzdTIsn.png" alt="Logo IESB" class="h-10">
+                <div>
+                    <h1 class="text-xl font-bold text-red-600">Tampinha Solidária</h1>
+                    <p class="text-sm text-gray-600">Centro Universitário IESB</p>
+                </div>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#o-desafio" class="text-gray-600 hover:text-red-600 transition-colors">O Projeto</a>
+                <a href="#como-participar" class="text-gray-600 hover:text-red-600 transition-colors">Como Participar</a>
+                <a href="#nosso-impacto" class="text-gray-600 hover:text-red-600 transition-colors">Nosso Impacto</a>
+                <a href="#simulador" class="text-gray-600 hover:text-red-600 transition-colors">Simulador</a>
+                <a href="#como-participar"
+                    class="bg-red-600 text-white font-bold py-2 px-5 rounded-full flex items-center transition hover:bg-red-700">
+                    <i data-lucide="heart" class="w-4 h-4 mr-2"></i>
+                    PARTICIPAR
+                </a>
+            </nav>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-600 hover:text-red-600 focus:outline-none">
+                    <i id="menu-icon" data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <nav class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+                <a href="#o-desafio"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-red-500">O
+                    Projeto</a>
+                <a href="#como-participar"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-red-500">Como
+                    Participar</a>
+                <a href="#nosso-impacto"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-red-500">Nosso
+                    Impacto</a>
+                <a href="#simulador"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-white hover:bg-red-500">Simulador</a>
+                <a href="#como-participar"
+                    class="block mt-2 mx-2 text-center bg-red-600 text-white font-bold py-2 px-5 rounded-full transition hover:bg-red-700">
+                    PARTICIPAR
+                </a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+        <section class="relative bg-red-500 text-white text-center py-20 md:py-32 overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center opacity-20"
+                style="background-image: url('https://placehold.co/1920x1080/c92a2a/ffffff?text=Tampinhas');"></div>
+            <div class="relative z-10 container mx-auto px-6">
+                <h2 class="text-4xl md:text-6xl font-extrabold leading-tight">Tampinha <span
+                        class="bg-yellow-400 text-red-600 px-2 rounded-md">Solidária</span> IESB</h2>
+                <p class="mt-4 text-lg md:text-xl max-w-3xl mx-auto">
+                    Transforme um gesto simples em <strong>mobilidade e dignidade</strong>. Cada tampinha conta para
+                    uma vida mais autônoma.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#como-participar"
+                        class="bg-red-700 text-white font-bold py-3 px-8 rounded-full flex items-center transition hover:bg-red-800 w-full sm:w-auto justify-center">
+                        <i data-lucide="heart" class="w-5 h-5 mr-2"></i>
+                        PARTICIPE AGORA
+                    </a>
+                    <a href="#o-desafio"
+                        class="bg-green-500 text-white font-bold py-3 px-8 rounded-full flex items-center transition hover:bg-green-600 w-full sm:w-auto justify-center">
+                        <i data-lucide="info" class="w-5 h-5 mr-2"></i>
+                        Saiba Como Funciona
+                    </a>
+                </div>
+                <div
+                    class="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto text-left backdrop-blur-sm bg-black/20 p-6 rounded-lg">
+                    <div class="text-center">
+                        <p class="text-4xl font-bold">600Kg+</p>
+                        <p class="text-sm uppercase tracking-wider">Meta de Arrecadação</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-4xl font-bold">2</p>
+                        <p class="text-sm uppercase tracking-wider">Cadeiras de Roda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- O Desafio Section -->
+        <section id="o-desafio" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800">O Desafio da <span class="text-red-600">Mobilidade</span>
+                </h2>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+                    No Brasil, milhões de idosos e pessoas com deficiência enfrentam dificuldades de locomoção que
+                    limitam sua autonomia e qualidade de vida.
+                </p>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12 max-w-5xl mx-auto text-left">
+                    <!-- O Problema -->
+                    <div class="bg-red-50 p-8 rounded-lg border-l-4 border-red-500">
+                        <h3 class="flex items-center text-2xl font-bold text-red-800">
+                            <i data-lucide="alert-triangle" class="w-7 h-7 mr-3 text-red-600"></i>
+                            O Problema
+                        </h3>
+                        <ul class="mt-4 space-y-3 text-gray-700 list-disc list-inside">
+                            <li>Falta de acesso a equipamentos de mobilidade adequados</li>
+                            <li>Isolamento social e perda de autonomia</li>
+                            <li>Dificuldade de acesso a serviços de saúde e lazer</li>
+                            <li>Impacto negativo na saúde física e mental</li>
+                        </ul>
+                    </div>
+                    <!-- Nossa Solução -->
+                    <div class="bg-green-50 p-8 rounded-lg border-l-4 border-green-500">
+                        <h3 class="flex items-center text-2xl font-bold text-green-800">
+                            <i data-lucide="heart-handshake" class="w-7 h-7 mr-3 text-green-600"></i>
+                            Nossa Solução
+                        </h3>
+                        <ul class="mt-4 space-y-3 text-gray-700 list-disc list-inside">
+                            <li>Um gesto simples que transforma vidas: coletar tampinhas plásticas e convertê-las em
+                                cadeiras de rodas.</li>
+                            <li>Cada tampinha conta para um futuro mais inclusivo</li>
+                            <li>Sustentabilidade através da reciclagem responsável</li>
+                            <li>Mobilização da comunidade universitária</li>
+                            <li>Parceria sólida com o Rotary Club</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Participar -->
+        <section id="como-participar" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center">
+                    <h2 class="text-4xl font-bold text-gray-800">Como <span class="text-red-600">Participar</span></h2>
+                    <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+                        Instruções simples para você fazer parte desta corrente do bem.
+                    </p>
+                </div>
+                <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                    <!-- O que coletar -->
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">O Que Coletar?</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="font-semibold text-lg text-green-700 flex items-center">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 mr-2"></i> Materiais Aceitos:
+                                </h4>
+                                <p class="text-sm text-gray-500 mb-2">Aceitamos tampas plásticas rígidas de diversos produtos. Entregue-as limpas!</p>
+                                <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                                    <li><strong>Bebidas:</strong> Garrafas PET (refrigerante, água), caixas de leite, sucos.</li>
+                                    <li><strong>Alimentos:</strong> Potes de maionese, ketchup, requeijão, Nutella.</li>
+                                    <li><strong>Higiene e Limpeza:</strong> Shampoo, creme dental, desodorante, amaciante.</li>
+                                </ul>
+                            </div>
+                             <div>
+                                <h4 class="font-semibold text-lg text-red-700 flex items-center">
+                                    <i data-lucide="x-circle" class="w-5 h-5 mr-2"></i> Materiais NÃO Aceitos:
+                                </h4>
+                                 <p class="text-sm text-gray-500 mb-2">Não misture estes itens para não dificultar a triagem.</p>
+                                <ul class="list-disc list-inside space-y-1 text-gray-600 pl-4">
+                                    <li>Tampas de metal (cerveja, geleia).</li>
+                                    <li>Lacres de plástico (anéis de segurança).</li>
+                                    <li>Tampas de potes de marmita.</li>
+                                    <li>Qualquer objeto que não seja tampa plástica rígida.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Pontos de Coleta -->
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Pontos de Coleta no Campus</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="w-8 h-8 text-red-500 mt-1 mr-4 flex-shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-lg">Portaria Principal</h4>
+                                    <p class="text-gray-600">Segunda a Sexta: 7h45 às 22h00<br>Sábados: 8h00 às 14h00</p>
+                                </div>
+                            </div>
+                            <div class="border-t my-4"></div>
+                            <div class="flex items-start">
+                                <i data-lucide="map-pin" class="w-8 h-8 text-red-500 mt-1 mr-4 flex-shrink-0"></i>
+                                <div>
+                                    <h4 class="font-bold text-lg">Refeitório</h4>
+                                     <p class="text-gray-600">Segunda a Sexta: 7h45 às 22h00<br>Sábados: 8h00 às 14h00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nosso Impacto Section -->
+        <section id="nosso-impacto" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800">Nossas <span class="text-red-600">Metas Atuais</span></h2>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+                    Acompanhe como nossa comunidade está transformando tampinhas em mobilidade e dignidade.
+                </p>
+                <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Card 1 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md text-center">
+                        <i data-lucide="recycle" class="w-12 h-12 text-red-500 mx-auto"></i>
+                        <p class="mt-4 text-5xl font-bold text-red-600">600Kg</p>
+                        <p class="text-lg font-semibold text-gray-700">Meta de Arrecadação</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md text-center">
+                        <i data-lucide="accessible" class="w-12 h-12 text-blue-500 mx-auto"></i>
+                        <p class="mt-4 text-5xl font-bold text-blue-600">2</p>
+                        <p class="text-lg font-semibold text-gray-700">Cadeiras de Rodas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="bg-red-600 text-white">
+            <div class="container mx-auto px-6 py-16 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">Seja Parte Desta Transformação!</h2>
+                <p class="mt-4 max-w-2xl mx-auto">Cada tampinha que você trouxer nos aproxima da próxima vida
+                    transformada.</p>
+                <div class="mt-8">
+                    <a href="#como-participar"
+                        class="bg-white text-red-600 font-bold py-3 px-8 rounded-full flex items-center transition hover:bg-red-100 mx-auto w-fit">
+                        <i data-lucide="heart" class="w-5 h-5 mr-2"></i> Quero Contribuir Agora
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulador de Impacto -->
+        <section id="simulador" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800">Simule o <span class="text-red-600">Seu Impacto</span>
+                </h2>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+                    Veja como a união de pequenas ações pode gerar uma grande transformação.
+                </p>
+                <div class="mt-12 max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <!-- Controles -->
+                        <div class="space-y-6 text-left">
+                            <div>
+                                <label for="participantes" class="block text-sm font-medium text-gray-700">Quantidade
+                                    de participantes engajados:</label>
+                                <input type="number" id="participantes" name="participantes" value="2000"
+                                    class="mt-1 block w-full py-3 px-4 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-base">
+                                <p class="mt-2 text-xs text-gray-500">Exemplo: 10 mil pessoas.</p>
+                            </div>
+                            <div>
+                                <label for="tampas" class="block text-sm font-medium text-gray-700">Média de tampas por
+                                    participante (por mês):</label>
+                                <select id="tampas" name="tampas"
+                                    class="mt-1 block w-full py-3 px-4 border border-gray-300 bg-white rounded-md shadow-sm focus:outline-none focus:ring-red-500 focus:border-red-500 sm:text-base">
+                                    <option>10</option>
+                                    <option>25</option>
+                                    <option selected>50</option>
+                                    <option>100</option>
+                                    <option>200</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- Resultados -->
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div class="bg-green-100 p-4 rounded-lg flex flex-col justify-center items-center h-full">
+                                <i data-lucide="heart" class="w-10 h-10 text-green-600 mx-auto"></i>
+                                <p id="cadeiras-resultado" class="mt-2 text-4xl font-bold text-green-700">0</p>
+                                <p class="text-sm font-semibold text-green-800">Cadeiras de Rodas Doadas</p>
+                            </div>
+                            <div class="bg-blue-100 p-4 rounded-lg flex flex-col justify-center items-center h-full">
+                                <i data-lucide="leaf" class="w-10 h-10 text-blue-600 mx-auto"></i>
+                                <p id="tampas-resultado" class="mt-2 text-4xl font-bold text-blue-700">0</p>
+                                <p class="text-sm font-semibold text-blue-800">Tampinhas a menos no ambiente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parceiros -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-gray-800">Nossos <span class="text-red-600">Parceiros</span></h2>
+                <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-600">
+                    Juntos, construímos uma rede de solidariedade que transforma vidas através da educação e ação
+                    social.
+                </p>
+                <div class="mt-12 flex flex-wrap justify-center items-center gap-x-12 gap-y-8">
+                    <img src="https://i.imgur.com/34FBC1e.png" alt="Logo Rotary Club de Brasília International"
+                        class="h-20">
+                    <img src="https://i.imgur.com/BzdTIsn.png" alt="Logo IESB Centro Universitário" class="h-16">
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <!-- Coluna 1: Logo e Descrição -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center space-x-2">
+                        <img src="https://i.imgur.com/BzdTIsn.png" alt="Logo IESB" class="h-10 bg-white p-1 rounded">
+                        <div>
+                            <h2 class="text-xl font-bold">Tampinha Solidária IESB</h2>
+                            <p class="text-sm text-gray-400">Mobilidade e Dignidade</p>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-300 text-sm max-w-md">
+                        Transformando tampinhas plásticas em cadeiras de rodas através da parceria entre IESB e Rotary
+                        Club. Cada gesto conta para um futuro mais inclusivo.
+                    </p>
+                </div>
+                <!-- Coluna 2: Contato -->
+                <div>
+                    <h3 class="font-bold uppercase tracking-wider">Contato</h3>
+                    <div class="mt-4 space-y-3 text-sm">
+                        <a href="mailto:emailfornecido@iesb.br"
+                            class="flex items-center text-gray-300 hover:text-white transition-colors">
+                            <i data-lucide="mail" class="w-4 h-4 mr-2"></i>
+                            emailfornecido@iesb.br
+                        </a>
+                        <a href="https://www.google.com/maps/place/Centro+Universit%C3%A1rio+IESB+-+Campus+EDSON+MACHADO+(Asa+Sul)/@-15.835866,-47.913838,5858m/data=!3m1!1e3!4m6!3m5!1s0x935a255ac54e5865:0xccb35721f77a92e8!8m2!3d-15.8358663!4d-47.9138384!16s%2Fm%2F0_lgqjf?hl=en&entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" rel="noopener noreferrer"
+                            class="flex items-center text-gray-300 hover:text-white transition-colors">
+                            <i data-lucide="map-pin" class="w-4 h-4 mr-2"></i>
+                            IESB Campus Brasília - Asa Sul
+                        </a>
+                    </div>
+                </div>
+                <!-- Coluna 3: Links Úteis -->
+                <div>
+                    <h3 class="font-bold uppercase tracking-wider">Links Úteis</h3>
+                    <div class="mt-4 space-y-3 text-sm">
+                        <a href="https://www.rotarybrasiliainternational.org/" target="_blank"
+                            rel="noopener noreferrer" class="text-gray-300 hover:text-white transition-colors">Rotary
+                            Club Brasília</a>
+                        <a href="https://www.iesb.br/home/" target="_blank" rel="noopener noreferrer"
+                            class="text-gray-300 hover:text-white transition-colors">IESB</a>
+                    </div>
+                </div>
+                <!-- Coluna 4: Redes Sociais -->
+                 <div>
+                    <h3 class="font-bold uppercase tracking-wider">Redes Sociais</h3>
+                    <div class="mt-4 space-y-3 text-sm">
+                        <a href="https://www.instagram.com/iesb_oficial/" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-300 hover:text-white transition-colors" aria-label="Instagram do IESB">
+                            <i data-lucide="instagram" class="w-5 h-5 mr-2"></i>
+                            <span>@iesb_oficial</span>
+                        </a>
+                        <a href="https://www.instagram.com/rotarybrasiliainternational/" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-300 hover:text-white transition-colors" aria-label="Instagram do Rotary">
+                            <i data-lucide="instagram" class="w-5 h-5 mr-2"></i>
+                            <span>@rotarybrasiliainternational</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center text-sm">
+                     <div class="mb-6 md:mb-0">
+                        <h3 class="font-bold uppercase tracking-wider text-center md:text-left mb-4">Apoio aos ODS</h3>
+                        <div class="flex flex-wrap gap-2 justify-center md:justify-start">
+                             <a href="https://brasil.un.org/pt-br/sdgs/3" target="_blank" rel="noopener noreferrer" class="block bg-green-600 text-white text-xs font-semibold px-2 py-1 rounded hover:bg-green-700 transition-colors">ODS 3 - Saúde e Bem-estar</a>
+                             <a href="https://brasil.un.org/pt-br/sdgs/11" target="_blank" rel="noopener noreferrer" class="block bg-yellow-600 text-white text-xs font-semibold px-2 py-1 rounded hover:bg-yellow-700 transition-colors">ODS 11 - Cidades Sustentáveis</a>
+                             <a href="https://brasil.un.org/pt-br/sdgs/12" target="_blank" rel="noopener noreferrer" class="block bg-orange-600 text-white text-xs font-semibold px-2 py-1 rounded hover:bg-orange-700 transition-colors">ODS 12 - Consumo Responsável</a>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-center md:text-right">
+                        &copy; 2024 Tampinha Solidária IESB. Todos os direitos reservados.
+                        <br>
+                        <span class="text-xs">Uma iniciativa do IESB em parceria com o Rotary Club de Brasília</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica do Menu Mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        if (menuBtn && mobileMenu && menuIcon) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                // Troca o ícone
+                const isMenuOpen = !mobileMenu.classList.contains('hidden');
+                menuIcon.setAttribute('data-lucide', isMenuOpen ? 'x' : 'menu');
+                lucide.createIcons(); // Recria o ícone para aplicar a mudança
+            });
+        }
+
+
+        // Lógica do Simulador
+        const participantesInput = document.getElementById('participantes');
+        const tampasSelect = document.getElementById('tampas');
+        const cadeirasResult = document.getElementById('cadeiras-resultado');
+        const tampasResult = document.getElementById('tampas-resultado');
+
+        // Média de 80.000 tampinhas (aprox. 160kg) para uma cadeira de rodas
+        const TAMPAS_POR_CADEIRA = 80000;
+
+        function formatarNumero(num) {
+            return new Intl.NumberFormat('pt-BR').format(num);
+        }
+
+        function calcularImpacto() {
+            if (participantesInput && tampasSelect && cadeirasResult && tampasResult) {
+                const numParticipantes = parseInt(participantesInput.value, 10) || 0;
+                const numTampas = parseInt(tampasSelect.value, 10);
+
+                const totalTampas = numParticipantes * numTampas;
+                const totalCadeiras = Math.floor(totalTampas / TAMPAS_POR_CADEIRA);
+
+                cadeirasResult.textContent = formatarNumero(totalCadeiras);
+                tampasResult.textContent = formatarNumero(totalTampas);
+            }
+        }
+
+        if (participantesInput && tampasSelect) {
+            participantesInput.addEventListener('input', calcularImpacto);
+            tampasSelect.addEventListener('change', calcularImpacto);
+            // Calcula o valor inicial ao carregar a página
+            document.addEventListener('DOMContentLoaded', calcularImpacto);
+        }
+
+        // Inicializa os ícones
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
+
